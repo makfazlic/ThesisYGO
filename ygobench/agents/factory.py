@@ -10,6 +10,12 @@ from ygobench.config import default_model_config
 
 
 def create_agent(agent_id: str, *, seed: int = 0) -> BaseAgent:
+    if agent_id == "ppo-v3":
+        from ygobench.agents.ppo_agent_v3 import PPOAgentV3
+        return PPOAgentV3(seed=seed)
+    if agent_id == "ppo":
+        from ygobench.agents.ppo_agent import PPOAgent
+        return PPOAgent(seed=seed)
     if agent_id == "passive":
         return PassiveAgent()
     if agent_id == "random":

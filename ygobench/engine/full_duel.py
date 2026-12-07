@@ -211,6 +211,11 @@ def run_duel(
     try:
         deck1 = _parse_deck(deck1_path)
         deck2 = _parse_deck(deck2_path)
+
+        # Independently shuffle both main decks
+        random.Random(seed * 2).shuffle(deck1["main"])
+        random.Random(seed * 2 + 1).shuffle(deck2["main"])
+
         _create_match(engine, core, seed=seed, flags=core.DUEL_MODE_MR5)
         _add_deck(engine, core, player=0, deck=deck1)
         _add_deck(engine, core, player=1, deck=deck2)
