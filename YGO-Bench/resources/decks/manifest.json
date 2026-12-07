@@ -1,0 +1,17 @@
+{
+  "Edison_Blackwings": {
+    "name": "[Edison] Blackwings",
+    "archetype": "Edison / Aggro",
+    "difficulty": "intermediate",
+    "accent": "#8fd3ff",
+    "description": "A deck for thesis experiments"
+  },
+  "YugiKaiba_VanillaBeat": {
+    "name": "[YugiKaiba] Vanilla Beat",
+    "archetype": "YK / Aggro",
+    "difficulty": "intermediate",
+    "accent": "#72d5a5",
+    "description": "A deck for thesis experiments"
+  }
+}
+
